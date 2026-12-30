@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/lotusNoor/static/css/main.d5f048b0.chunk.css",
+    "main.js": "/lotusNoor/static/js/main.669a45dd.chunk.js",
+    "main.js.map": "/lotusNoor/static/js/main.669a45dd.chunk.js.map",
+    "runtime-main.js": "/lotusNoor/static/js/runtime-main.5e6753ed.js",
+    "runtime-main.js.map": "/lotusNoor/static/js/runtime-main.5e6753ed.js.map",
+    "static/css/2.6b560088.chunk.css": "/lotusNoor/static/css/2.6b560088.chunk.css",
+    "static/js/2.99e9a699.chunk.js": "/lotusNoor/static/js/2.99e9a699.chunk.js",
+    "static/js/2.99e9a699.chunk.js.map": "/lotusNoor/static/js/2.99e9a699.chunk.js.map",
+    "static/js/3.42d97813.chunk.js": "/lotusNoor/static/js/3.42d97813.chunk.js",
+    "static/js/3.42d97813.chunk.js.map": "/lotusNoor/static/js/3.42d97813.chunk.js.map",
+    "index.html": "/lotusNoor/index.html",
+    "static/css/2.6b560088.chunk.css.map": "/lotusNoor/static/css/2.6b560088.chunk.css.map",
+    "static/css/main.d5f048b0.chunk.css.map": "/lotusNoor/static/css/main.d5f048b0.chunk.css.map",
+    "static/js/2.99e9a699.chunk.js.LICENSE.txt": "/lotusNoor/static/js/2.99e9a699.chunk.js.LICENSE.txt",
+    "static/media/LOGO-RAINBOW.e46f0bad.png": "/lotusNoor/static/media/LOGO-RAINBOW.e46f0bad.png",
+    "static/media/footer.css": "/lotusNoor/static/media/ba.a9d88e8b.jpg",
+    "static/media/index.css": "/lotusNoor/static/media/marbile.056452a1.jpg"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.5e6753ed.js",
+    "static/css/2.6b560088.chunk.css",
+    "static/js/2.99e9a699.chunk.js",
+    "static/css/main.d5f048b0.chunk.css",
+    "static/js/main.669a45dd.chunk.js"
+  ]
+}
